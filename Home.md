@@ -178,6 +178,10 @@
                 return _repository.Query(Sql.Builder.Where("name = @name",name));
             }            
 
-##Other providers 其他数据源
+## Other providers 其他数据源
 * AUV.Entityframework6
 * AUV.PetaPoco5
+
+### [Click to build project with template](https://github.com/Williamsoft520/AUV/tree/master/template)
+
+### [点这里用模板快速创建项目](https://github.com/Williamsoft520/AUV/tree/master/template)
